@@ -23,8 +23,8 @@
 
 <h2 align="center">✦ Featured Projects ✦</h2>
 <p align="center">
-<a href="https://github.com/DikaMahendraa/smart-library-system"><img src="./library.svg" width="49%" alt="Smart Library System: Java, MySQL, OOP"/></a>
-<a href="https://github.com/DikaMahendraa/ARENA-PERTARUNGAN"><img src="./arena.svg" width="49%" alt="Arena Pertarungan: Java game"/></a>
+<a href="https://github.com/DikaMahendraa/smart-library-system"><img src="./Library.svg" width="49%" alt="Smart Library System: Java, MySQL, OOP"/></a>
+<a href="https://github.com/DikaMahendraa/ARENA-PERTARUNGAN"><img src="./Arena.svg" width="49%" alt="Arena Pertarungan: Java game"/></a>
 </p>
 
 <p align="center">
@@ -44,12 +44,7 @@
 
 <div align="center">
 
-<img src="./profile/stats.svg" height="170" alt="GitHub stats"/>
-<img src="./profile/top-langs.svg" height="170" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=DikaMahendraa&hide_border=true&background=101827&ring=E9A66A&fire=E9A66A&currStreakLabel=E9A66A&currStreakNum=F5EBD7&sideNums=F5EBD7&sideLabels=A9CFE8&dates=A5B89A" width="70%" alt="GitHub streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DikaMahendraa&bg_color=101827&color=F5EBD7&line=E9A66A&point=A9CFE8&area=true&area_color=A5B89A&hide_border=true" width="100%" alt="Contribution graph"/>
+<img src="https://streak-stats.demolab.com?user=DikaMahendraa&hide_border=true&background=101827&ring=E9A66A&fire=E9A66A&currStreakLabel=E9A66A&currStreakNum=F5EBD7&sideNums=F5EBD7&sideLabels=A9CFE8&dates=A5B89A" width="80%" alt="GitHub streak"/>
 
 </div>
 
