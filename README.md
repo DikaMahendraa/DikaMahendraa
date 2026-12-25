@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Dika Mahendra, Frontend Developer and UI/UX Enthusiast"/>
+<img src="./Banner.svg" width="100%" alt="Dika Mahendra, Frontend Developer and UI/UX Enthusiast"/>
 
 </div>
 
