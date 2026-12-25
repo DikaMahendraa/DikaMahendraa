@@ -1,12 +1,144 @@
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Sketch Up](https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Vagrant](https://img.shields.io/badge/vagrant-%231563FF.svg?style=for-the-badge&logo=vagrant&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=DikaMahendraa&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=DikaMahendraa&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=DikaMahendraa&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<div align="center">
+
+<!-- ================================= -->
+<!--          GAME START SCREEN        -->
+<!-- ================================= -->
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050816,35:101D3A,70:8B1E3F,100:050816&text=DIKA.exe&fontColor=00E5FF&fontSize=75&animation=fadeIn&stroke=00E5FF&strokeWidth=1" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2200&pause=700&color=00E5FF&center=true&vCenter=true&width=700&height=50&lines=%3E+LOADING+PLAYER+ONE...;%3E+WELCOME+TO+DIKA'S+WORLD;%3E+PLAYER+CLASS%3A+FRONTEND+DEVELOPER;%3E+MISSION%3A+BUILD+SOMETHING+AWESOME" alt="Game loading animation"/>
+
+<img src="https://img.shields.io/badge/PLAYER-DIKA-E62429?style=for-the-badge&labelColor=080B16"/>
+<img src="https://img.shields.io/badge/LEVEL-03-00D9FF?style=for-the-badge&labelColor=080B16"/>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-7CFC00?style=for-the-badge&labelColor=080B16"/>
+
+<br/>
+
+### 🎮 PRESS START TO EXPLORE MY PROFILE
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=DikaMahendraa&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## `01` // PLAYER PROFILE
+
+```javascript
+const dika = {
+  name: "Dika Mahendra",
+  role: "Frontend Developer",
+  education: "Information Technology @ Undiknas",
+  semester: 3,
+  specialization: "IT Develop",
+
+  interests: [
+    "Frontend Development",
+    "Web Development",
+    "UI/UX Design"
+  ],
+
+  mindset: "Learn. Build. Improve. Repeat.",
+  status: "Always leveling up!"
+};
+
+console.log("Welcome to my digital world!");
+```
+
+- 🎓 Information Technology student at **Universitas Pendidikan Nasional**.
+- 💻 Focused on Frontend Development and modern web technologies.
+- 🎨 Interested in UI/UX and creating engaging user interfaces.
+- 🚀 Always learning, experimenting, and building new projects.
+
+---
+
+## `02` // TECHNOLOGY INVENTORY
+
+<div align="center">
+
+### ⚡ MAIN WEAPONS
+
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,php,mysql&theme=dark"/>
+
+### 🧩 ADDITIONAL SKILLS
+
+<img src="https://skillicons.dev/icons?i=java,python,cs,cpp,vue,mongodb&theme=dark"/>
+
+### 🛠️ DEVELOPMENT TOOLS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark"/>
+
+</div>
+
+---
+
+## `03` // GITHUB PLAYER STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DikaMahendraa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=E62429&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DikaMahendraa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF"/>
+
+<br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=DikaMahendraa&theme=tokyonight&hide_border=true&background=0D1117&ring=E62429&fire=00D9FF&currStreakLabel=00D9FF"/>
+
+</div>
+
+---
+
+## `04` // CONTRIBUTION QUEST
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution animation"/>
+
+</div>
+
+---
+
+## `05` // PROJECT DATABASE
+
+<div align="center">
+
+<a href="https://github.com/DikaMahendraa?tab=repositories">
+<img src="https://img.shields.io/badge/START-EXPLORE_PROJECTS-E62429?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Every project is a new level. Every line of code is progress.**
+
+Explore my repositories and see what I'm building.
+
+</div>
+
+---
+
+## `06` // CONNECT WITH PLAYER
+
+<div align="center">
+
+<a href="https://github.com/DikaMahendraa">
+<img src="https://img.shields.io/badge/GITHUB-DikaMahendraa-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:14213D,100:E62429&height=140&section=footer" width="100%"/>
+
+### `> GAME NEVER OVER. KEEP BUILDING._`
+
+**Thanks for visiting my digital world!**
+
+<img src="https://komarev.com/ghpvc/?username=DikaMahendraa&style=for-the-badge&color=E62429&label=PROFILE+VISITORS"/>
+
+</div>
