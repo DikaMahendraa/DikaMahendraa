@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" shape-rendering="crispEdges">
+<style>
+text{font-family:'Courier New',monospace;font-weight:bold;text-anchor:middle;fill:#FFF4D6}
+.f{animation:k 3s ease-in-out infinite}@keyframes k{50%{opacity:.15}}
+.p rect{fill:#1F3A4D;stroke:#9FD8B5;stroke-width:2}
+</style>
+<defs><path id="a" d="M0 50v-16h24v-16h30V2h56v16h34v14h30v18z"/></defs>
+<rect width="1200" height="420" fill="#17263F"/>
+<rect y="190" width="1200" height="230" fill="#23405A"/>
+<path d="M1040 40h50v10h15v15h10v50h-10v15h-15v10h-50v-10h-15v-15h-10V65h10V50h15z" fill="#FFF0B8"/>
+<g fill="#4F7391"><use href="#a" x="40" y="80"/><use href="#a" x="970" y="140"/><use href="#a" x="150" y="190"/></g>
+<g fill="#FFF4D6"><path d="M80 40h6v6h-6zM260 70h5v5h-5zM420 34h5v5h-5zM760 46h6v6h-6zM930 95h5v5h-5zM1150 200h5v5h-5z"/></g>
+<path d="M0 340h90v-20h80v-18h130v18h90v20h110v18h170v-18h100v-22h120v-18h130v18h90v22h90v80H0z" fill="#3E7C62"/>
+<path d="M0 380h160v-14h200v14h220v14h240v-14h180v-14h200v54H0z" fill="#2A5A48"/>
+<path d="M945 280h80v52h-80z" fill="#E9D3A7"/><path d="M930 282v-12h18v-14h18v-14h38v14h18v14h18v12z" fill="#C8604A"/>
+<path d="M960 295h18v18h-18zM995 295h18v18h-18z" fill="#FFD966"/>
+<path d="M112 250h40v18h20v22h16v26h-32v50h-28v-50H96v-26h16v-22z" fill="#1E4638"/>
+<g fill="#FFE680"><path class="f" d="M250 290h7v7h-7z"/><path class="f" style="animation-delay:1s" d="M480 345h7v7h-7z"/><path class="f" style="animation-delay:2s" d="M840 320h7v7h-7z"/></g>
+<rect x="12" y="12" width="1176" height="396" fill="none" stroke="#9FD8B5" stroke-width="4"/>
+<text x="600" y="75" font-size="22" style="fill:#9FD8B5">&gt; hello_world();</text>
+<text x="600" y="140" font-size="64">DIKA MAHENDRA</text>
+<text x="600" y="180" font-size="22" letter-spacing="3">IT STUDENT @ UNDIKNAS</text>
+<g class="p"><rect x="230" y="208" width="230" height="40" rx="8"/><rect x="485" y="208" width="230" height="40" rx="8"/><rect x="740" y="208" width="230" height="40" rx="8"/></g>
+<g font-size="19"><text x="345" y="235">Frontend Dev</text><text x="600" y="235">Web Dev</text><text x="855" y="235">UI/UX Design</text></g>
+<g class="p"><rect x="345" y="264" width="90" height="32" rx="6"/><rect x="450" y="264" width="90" height="32" rx="6"/><rect x="555" y="264" width="90" height="32" rx="6"/><rect x="660" y="264" width="90" height="32" rx="6"/><rect x="765" y="264" width="90" height="32" rx="6"/></g>
+<g font-size="17"><text x="390" y="286">JS</text><text x="495" y="286">React</text><text x="600" y="286">Node</text><text x="705" y="286">PHP</text><text x="810" y="286">Java</text></g>
+</svg>
