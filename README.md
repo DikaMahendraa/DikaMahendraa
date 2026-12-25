@@ -44,6 +44,8 @@
 
 <div align="center">
 
+<img src="./contrib.svg" width="100%" alt="156 contributions in the last year"/>
+
 <img src="https://streak-stats.demolab.com?user=DikaMahendraa&hide_border=true&background=101827&ring=E9A66A&fire=E9A66A&currStreakLabel=E9A66A&currStreakNum=F5EBD7&sideNums=F5EBD7&sideLabels=A9CFE8&dates=A5B89A" width="80%" alt="GitHub streak"/>
 
 </div>
@@ -55,10 +57,8 @@
 
 <p align="center">
 <a href="https://github.com/DikaMahendraa"><img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub"/></a>
-<!-- Isi username/URL kamu, lalu hapus baris pembuka dan penutup komentar ini
-<a href="https://instagram.com/USERNAME_KAMU"><img src="https://skillicons.dev/icons?i=instagram" width="44" alt="Instagram"/></a>
-<a href="URL_LINKEDIN_KAMU"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn"/></a>
--->
+<a href="https://www.instagram.com/d.mhndrra/"><img src="https://skillicons.dev/icons?i=instagram" width="44" alt="Instagram"/></a>
+<a href="https://www.linkedin.com/in/dika-mahendra-584255344/"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn"/></a>
 </p>
 
 <br/>
