@@ -4,62 +4,43 @@
 
 </div>
 
-<br/>
-
-## ✦ A Little Introduction
-
-> *Turning ideas into websites, one project at a time.*
-
-I'm **Dika Mahendra**, an Information Technology student who enjoys building for the web and designing interfaces that feel calm and clear.
-
-| | |
-|:--|:--|
-| **University** | Universitas Pendidikan Nasional (Undiknas) |
-| **Program** | Information Technology, Semester 3 |
-| **Specialization** | IT Develop |
-| **Main Focus** | Frontend Development & UI/UX Design |
-
-```js
-const dika = { focus: ["Frontend", "UI/UX"], mindset: "Learn · Build · Improve" };
-```
 
 <br/>
 
-## ✦ The Toolkit
-
-<div align="center">
-
-**Main**
-
-<img src="https://skillicons.dev/icons?i=js,react,nodejs,php,mysql" alt="JavaScript, React, Node.js, PHP, MySQL"/>
-
-**Also exploring**
-
-<img src="https://skillicons.dev/icons?i=java,python,cs,cpp,vue,mongodb" alt="Java, Python, C#, C++, Vue.js, MongoDB"/>
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, VS Code, Figma"/>
-
-</div>
+<img src="./About.svg" width="100%" alt="About Dika Mahendra: Information Technology student at Universitas Pendidikan Nasional, focused on Frontend Development and UI/UX Design"/>
 
 <br/>
 
-## ✦ Featured Projects
+<h2 align="center">✦ The Toolkit ✦</h2>
 
+<table align="center">
+<tr><td align="center"><b>Main</b></td><td><img src="https://skillicons.dev/icons?i=js,react,nodejs,php,mysql" height="44" alt="JavaScript, React, Node.js, PHP, MySQL"/></td></tr>
+<tr><td align="center"><b>Exploring</b></td><td><img src="https://skillicons.dev/icons?i=java,python,cs,cpp,vue,mongodb" height="44" alt="Java, Python, C#, C++, Vue.js, MongoDB"/></td></tr>
+<tr><td align="center"><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma" height="44" alt="Git, GitHub, VS Code, Figma"/></td></tr>
+</table>
+
+<br/>
+
+<h2 align="center">✦ Featured Projects ✦</h2>
 <p align="center">
-<a href="https://github.com/DikaMahendraa/smart-library-system"><img src="./library.svg" width="48%" alt="Smart Library System: Java, MySQL, OOP"/></a>
-<a href="https://github.com/DikaMahendraa/ARENA-PERTARUNGAN"><img src="./arena.svg" width="48%" alt="Arena Pertarungan: Java game"/></a>
+<a href="https://github.com/DikaMahendraa/smart-library-system"><img src="./library.svg" width="49%" alt="Smart Library System: Java, MySQL, OOP"/></a>
+<a href="https://github.com/DikaMahendraa/ARENA-PERTARUNGAN"><img src="./arena.svg" width="49%" alt="Arena Pertarungan: Java game"/></a>
 </p>
 
-| Project | About | Tech |
-|:--|:--|:--|
-| [Web Peminjaman Buku](https://github.com/DikaMahendraa/web-peminjaman-buku-sederhana) | Web peminjaman buku sederhana | Node.js, MySQL, VPS |
-| [CareConnect](https://github.com/DikaMahendraa/CareConnect) | Proyek web | EJS |
+<p align="center">
+<a href="https://github.com/DikaMahendraa/web-peminjaman-buku-sederhana"><b>Web Peminjaman Buku</b></a> · Node.js, MySQL, VPS<br/>
+<a href="https://github.com/DikaMahendraa/CareConnect"><b>CareConnect</b></a> · EJS
+</p>
 
 <br/>
 
-## ✦ Journey in Numbers
+<h2 align="center">✦ Mini Game ✦</h2>
+
+<img src="./Game.svg" width="100%" alt="Pixel game: a hero jumps over slimes and zombies"/>
+
+<br/>
+
+<h2 align="center">✦ Journey in Numbers ✦</h2>
 
 <div align="center">
 
@@ -72,9 +53,10 @@ const dika = { focus: ["Frontend", "UI/UX"], mindset: "Learn · Build · Improve
 
 </div>
 
+
 <br/>
 
-## ✦ Find Me
+<h2 align="center">✦ Find Me ✦</h2>
 
 <p align="center">
 <a href="https://github.com/DikaMahendraa"><img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub"/></a>
