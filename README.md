@@ -5,7 +5,7 @@
 <!--          GAME START SCREEN        -->
 <!-- ================================= -->
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050816,35:101D3A,70:8B1E3F,100:050816&text=DIKA.exe&fontColor=00E5FF&fontSize=75&animation=fadeIn&stroke=00E5FF&strokeWidth=1" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050816,35:101D3A,70:8B1E3F,100:050816&text=DIKA&fontColor=00E5FF&fontSize=75&animation=fadeIn&stroke=00E5FF&strokeWidth=1" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2200&pause=700&color=00E5FF&center=true&vCenter=true&width=700&height=50&lines=%3E+LOADING+PLAYER+ONE...;%3E+WELCOME+TO+DIKA'S+WORLD;%3E+PLAYER+CLASS%3A+FRONTEND+DEVELOPER;%3E+MISSION%3A+BUILD+SOMETHING+AWESOME" alt="Game loading animation"/>
 
