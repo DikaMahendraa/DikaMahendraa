@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 600">
+<style>text{font-family:Verdana,sans-serif;fill:#D9E6E0}.h{font-size:30px;font-weight:bold;fill:#FFF4D6}.s{font-size:19px}.t{font-size:17px;text-anchor:middle}</style>
+<rect x="3" y="3" width="554" height="594" rx="20" fill="#152033" stroke="#6FAF92" stroke-width="4"/>
+<rect x="20" y="20" width="520" height="270" fill="#23405A"/>
+<path d="M75 45h35v10h10v35h-10v10H75v-10H65V55h10z" fill="#FFF0B8"/>
+<path d="M20 230h100v-20h160v20h130v-25h130v85H20z" fill="#3E7C62"/>
+<path d="M150 255v-45h20v-25h25v-15h60v15h25v25h20v45z" fill="#8FE0C0"/>
+<path d="M190 205h14v20h-14zM245 205h14v20h-14z" fill="#152033"/>
+<path d="M390 90h20v20h-10v90h-20v-90h-10V90z" fill="#E8EEF2"/><path d="M355 200h90v16h-90zM390 216h20v45h-20z" fill="#C8604A"/>
+<text class="h" x="30" y="340">Arena Pertarungan</text>
+<text class="s" x="30" y="385">Game pertarungan berbasis Java</text>
+<text class="s" x="30" y="415">melawan tiga musuh: slime,</text>
+<text class="s" x="30" y="445">naga, dan zombie.</text>
+<g fill="none" stroke="#9FD8B5" stroke-width="2"><rect x="30" y="470" width="90" height="34" rx="17"/><rect x="132" y="470" width="100" height="34" rx="17"/></g>
+<text class="t" x="75" y="493">Java</text><text class="t" x="182" y="493">Game</text>
+<rect x="30" y="525" width="210" height="48" rx="10" fill="#6FAF92"/>
+<text class="t" x="135" y="555" style="fill:#10231C;font-weight:bold">View repository ↗</text>
+</svg>
